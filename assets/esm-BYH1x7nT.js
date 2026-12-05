@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-CL89Yuds.js","./index-Bo6xDENG.js","./r3f-DHxXEsW1.js","./three-DxVm7sOD.js"])))=>i.map(i=>d[i]);
+import{_ as r}from"./r3f-DHxXEsW1.js";import{r as t}from"./index-Bo6xDENG.js";import"./three-DxVm7sOD.js";const _=t("Preferences",{web:()=>r(()=>import("./web-CL89Yuds.js"),__vite__mapDeps([0,1,2,3]),import.meta.url).then(e=>new e.PreferencesWeb)});export{_ as Preferences};
