@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Static Frequency · Privacy Policy</title>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #08090a; color: #e9e2cf; font: 17px/1.6 "American Typewriter", "Courier New", ui-monospace, monospace; }
+  main { max-width: 44rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  h1 { font-size: 1.6rem; letter-spacing: 0.04em; margin: 0 0 0.25rem; }
+  h2 { font-size: 1.1rem; margin: 2rem 0 0.4rem; color: #f3c98b; }
+  p, li { color: #d8d1bf; }
+  a { color: #f3c98b; }
+  .muted { color: #9a937f; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Static Frequency — Privacy Policy</h1>
+  <p class="muted">Effective 5 December 2026. Applies to the Static Frequency app for iPhone and iPad, the computer version and the web version of the game.</p>
+
+  <h2>The short version</h2>
+  <p>Playing alone needs no account, and the game never asks who you are. In the app, playing with others, having friends and inviting them needs Sign in with Apple, which gives the game no name and no e-mail address (see <a href="#accounts">Accounts, friends and notifications</a>). The game does not sell your data and does not track you across other companies' apps and websites: the app never asks for, or uses, your device's advertising identifier.</p>
+  <p>Three things leave your device: anonymous play data, which you can turn off (see <a href="#playdata">Play data</a>); in the app, a full-screen ad after you are caught, served by Unity, unless you have bought "No ads" (see <a href="#appads">Advertising in the app</a>); and in the web version, ads from Google, which uses cookies for them (see <a href="#ads">Advertising in the web version</a>). Everything else the game remembers stays on your device.</p>
+
+  <h2>What is kept on your device</h2>
+  <ul>
+    <li>Your settings (look speed, brightness, volumes, subtitles and language, and the like).</li>
+    <li>Your progress: the notes you have filed in the case file, your best times, whether you have finished the night.</li>
+    <li>A night you were in the middle of when the app was closed, so it can be continued.</li>
+    <li>A short record of how your last nights ended, used only by the game on your device.</li>
+    <li>Your profile (the name you choose, your XP, your character) and your daily reward streak.</li>
+  </ul>
+  <p>None of this leaves your device, except as described under <a href="#together">Playing together</a> and <a href="#accounts">Accounts, friends and notifications</a>. Deleting the app deletes it.</p>
+
+  <h2 id="playdata">Play data</h2>
+  <p>To see how far players get and what goes wrong, the game sends anonymous events to PostHog, an analytics service, on servers in the European Union: that the game was opened; when a night starts and how it ends (the mode, how long it lasted, what caught you, how many notes you had filed); what you do during a night and where on the game's own made-up map you were when you did it (a generator repaired or put out, a radio tuned, a note read, something picked up, the torch switched on or off, hiding, being hurt, seeing the creature); which screens of the game you open and in what order (the home screen, settings, a room, the pause menu and so on); whether an ad was shown; whether a "No ads" purchase went through; where your character walked on the game's own made-up map during a night (a point every two seconds, and where it was caught or the night was left); how long the game took to load and how smoothly it ran; and the game's own error messages. Each event carries the platform (iPhone/iPad, web or computer), the kind of device (phone, tablet or computer), the game's build number and its language.</p>
+  <p>The events are tied to a random identifier the game makes up and keeps on your device, never to your name, your Apple Account, an advertising identifier or anything else that says who you are. No recording of the screen, no taps or keystrokes, no real-world location. We have PostHog discard IP addresses. Turn it off at any time in <strong>Settings › Controls › Share anonymous play data</strong>: nothing more is sent from then on. PostHog processes this data for us under its <a href="https://posthog.com/privacy">Privacy Policy</a>.</p>
+
+  <h2 id="appads">Advertising in the app</h2>
+  <p>The app for iPhone and iPad shows a full-screen ad when you leave the end screen after being caught, to start again or to go back to the menu. It never shows an ad while you play, nor after a night you survive. The ads are served by Unity (Unity LevelPlay, with Unity Ads), which receives from your device the technical information needed to choose, show and count an ad, such as the device model, operating system, language, a rough location derived from the IP address, and how you interacted with the ad. The app does not give Unity your advertising identifier and does not ask to track you, so the ads are not personalised from your activity in other apps; in the European Economic Area and the United Kingdom they are not personalised at all. Unity handles this information under its <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Privacy Policy</a>.</p>
+  <p><strong>No ads:</strong> a one-time in-app purchase removes the ads for good, on every iPhone and iPad signed in to the same Apple Account (Settings › Controls › Ads, or the button on the end screen; "Restore purchase" brings it back on a new device). With it, the app does not start Unity's ad service at all. The purchase is handled by Apple; we receive no payment details, only that it was bought.</p>
+  <p>The computer version has no ads.</p>
+
+  <h2 id="together">Playing together</h2>
+  <p>In a room ("Together"), the other players in it see the name and character in your profile, and hear you if you turn on your microphone. The game links your device directly to the other players' (peer to peer): your voice and the game itself travel between the devices in the room and are not recorded or stored by us. To find each other, the devices exchange short connection messages through public relay servers (MQTT brokers) and Google's and Cloudflare's STUN servers, which see your IP address. If the host makes a room <strong>open to all</strong>, the game also announces it through those relay servers while it waits for players, so that it shows in other players' list of open rooms: its code, the room's name, the host's name, how many are in it and of how many, and the kind of night. A room made "code only" is not announced. A room ends when its host leaves.</p>
+
+  <h2 id="accounts">Accounts, friends and notifications (the app, from version 1.4)</h2>
+  <p><strong>Sign in with Apple.</strong> In the app for iPhone, iPad and Mac, rooms, friends and invitations need you to sign in with Apple. The game asks Apple for nothing but the sign-in: no name and no e-mail address. Your device keeps the identifier Apple gives the game, to know that you have signed in.</p>
+  <p><strong>What is kept in iCloud.</strong> The game keeps its friends in its own iCloud container (Apple's CloudKit), under an identifier of your iCloud account made for this game alone:</p>
+  <ul>
+    <li>In its public database, readable by the game on other players' devices: your player card (the name and character in your profile, your XP, your friend code, whether you are hosting a room and its code, and when you were last in the game); your friend requests and friends, and the players you blocked; your invitations to a room; and your place on the leaderboard (your longest endless run and your fastest night won alone, your XP, and the name and character in your profile), which every player of the game can see. Each record can be changed or removed only by the player who made it.</li>
+    <li>Reports: if you report a player, the report (who reported whom, the player's name and the reason) is readable only by you and by the developer, to act on it.</li>
+    <li>In your private database, which only you can read: a copy of your profile and your streak, so that another device or a new installation continues them.</li>
+  </ul>
+  <p><strong>Notifications.</strong> Only if you allow them (the game asks when you choose "Tell me when a friend invites me" or "Remind me in the evening"): Apple's push service tells your device of a friend's request or invitation, and your device itself sets an evening reminder before a daily streak would be lost. Turn them off at any time in the device's Settings.</p>
+  <p><strong>Signing out and deleting.</strong> Sign out at any time (Profile › Account). <strong>Delete account</strong> (Profile › Account) removes everything above from iCloud: your card, your place on the leaderboard, your friend links, the invitations and reports you made, and your private copy; your XP on the device stays. To stop using Sign in with Apple with the game too: Settings › your name › Sign in with Apple. iCloud is operated by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+  <p><strong>Moderation.</strong> Names are chosen by players. Report a player from their row in Friends (More › Report): they are blocked at once and the report reaches the developer, who removes names and players that break the rules.</p>
+
+  <h2>Permissions the app may ask for</h2>
+  <ul>
+    <li><strong>Microphone</strong> — only when you turn on your microphone in a room, to talk to the other players. Nothing is recorded.</li>
+    <li><strong>Notifications</strong> — only if you ask for them (see <a href="#accounts">above</a>).</li>
+    <li><strong>Add to Photos</strong> — only when you choose to save a picture you took in Photo mode. The app never reads your photo library.</li>
+    <li><strong>Motion sensors</strong> — only if you turn on tilt aiming in Settings. The readings are used on the device, for aiming, and never stored or sent anywhere.</li>
+  </ul>
+  <p>The app also uses vibration and checks whether headphones are connected, to set its sound. Neither involves any personal data.</p>
+
+  <h2>Game Center</h2>
+  <p>The app is ready to use Apple's Game Center for features such as leaderboards and playing together. If you use them, Game Center is operated by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>; we do not receive your Apple ID or any personal information from it.</p>
+
+  <h2>The web version</h2>
+  <p>The web version is served by GitHub Pages. GitHub may record technical information such as IP addresses in its server logs, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. The game itself stores its settings and progress only in your browser.</p>
+
+  <h2 id="ads">Advertising in the web version</h2>
+  <p>The web version (not the iPhone app) shows a full-screen ad when you leave the end screen after being caught, to start again or to go back to the menu. It never shows an ad while you play. The ads are served by Google AdSense.</p>
+  <p>Google and its partners use cookies and similar technologies to show and measure these ads. Where you allow it, they also use them to personalise ads based on your visits to this and other websites. If you are in the European Economic Area, the United Kingdom or Switzerland, Google's consent message asks for your choice first, and you can change it later. Google handles this information under its own <a href="https://policies.google.com/privacy">Privacy Policy</a>. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a>, and turn personalised ads off in <a href="https://myadcenter.google.com/">My Ad Center</a>.</p>
+  <p>We do not receive any personal information from Google: only totals, such as how many ads were shown and what they earned.</p>
+
+  <h2>Children</h2>
+  <p>Static Frequency is a horror game and is not directed at children under 13. Playing alone, the game collects no personal information from anyone: the play data above is anonymous.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy: <a href="mailto:yoavtoren@gmail.com">yoavtoren@gmail.com</a></p>
+  <p class="muted"><a href="support.html">Support</a></p>
+</main>
+</body>
+</html>
